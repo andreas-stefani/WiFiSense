@@ -72,7 +72,7 @@ Set `STREAM_CSI` back to 0 and upload again.
 | Random split by clip | 192 / 38 | 1.00 |
 | Trained on me, tested on a friend | 192 / 108 | 1.00 |
 
-These look better than they are. A walking window is only labelled as a pass when its motion is clearly above idle, and the unclear ones (402 of 650) are dropped, so the classes never overlap. A simple threshold, kNN and SVM also get 1.00.
+These look better than they are. A walking window is only labelled as a pass when its motion is clearly above idle, and the unclear ones (402 of 600) are dropped, so the classes never overlap. A simple threshold, kNN and SVM also get 1.00.
 
 ## Limitations
 
