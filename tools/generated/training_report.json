@@ -1,0 +1,153 @@
+{
+  "seed": 42,
+  "epochs": 40,
+  "batch_size": 32,
+  "tensorflow": "2.15.1",
+  "numpy": "1.26.4",
+  "clips": {
+    "idle": 80,
+    "walking": 50
+  },
+  "window_packets": 100,
+  "stride_packets": 25,
+  "smooth_packets": 5,
+  "features": 56,
+  "parameters": 1361,
+  "experiment_A_random_split": {
+    "windows": {
+      "train": [
+        612,
+        131
+      ],
+      "val": [
+        156,
+        29
+      ],
+      "test": [
+        192,
+        38
+      ],
+      "dropped_walking_windows": 402
+    },
+    "pass_threshold_motion": 0.0723,
+    "mlp": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 38,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    },
+    "baseline_threshold": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 38,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    },
+    "knn_k3": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 38,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    },
+    "svm_rbf": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 38,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    }
+  },
+  "experiment_B_you_to_friend": {
+    "windows": {
+      "train": [
+        612,
+        64
+      ],
+      "val": [
+        156,
+        26
+      ],
+      "test": [
+        192,
+        108
+      ],
+      "dropped_walking_windows": 402
+    },
+    "pass_threshold_motion": 0.0723,
+    "mlp": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 108,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    },
+    "baseline_threshold": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 108,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    },
+    "knn_k3": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 108,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    },
+    "svm_rbf": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "TP": 108,
+      "TN": 192,
+      "FP": 0,
+      "FN": 0
+    }
+  },
+  "tflite_float32_test": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "TP": 38,
+    "TN": 192,
+    "FP": 0,
+    "FN": 0
+  },
+  "float_model_bytes": 7408,
+  "float_model_sha256": "cca2df0001b124527460429c785a3ce56cebaec36a97ae0c6a305ff40223d9fa",
+  "input_shape": [
+    1,
+    56
+  ],
+  "output_shape": [
+    1,
+    1
+  ],
+  "boundary_dtype": "float32"
+}
